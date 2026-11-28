@@ -20,7 +20,7 @@ ART_SIZE = 16           # pixel size of the artwork files (16x16)
 HEADER_HEIGHT = 60
 TICK_MS = 200           # how often the timer label refreshes
 
-# water ripple settings, change these if it feels too fast or slow
+# water ripple settings
 ANIM_MS = 30            # ms between redraws
 WAVE_SPEED = 5.0        # tiles per second (lower = slower)
 MAX_WAVE_SECONDS = 4.0  # so huge openings don't drag on forever
